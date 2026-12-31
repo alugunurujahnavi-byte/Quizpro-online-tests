@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+   
+    <title>Quizpro online tests</title>
+    <style>
+        body{
+            font-family:Arial,sans-serif ;
+            background-color:#f0f4ff;
+            margin:0;
+            padding:20px;
+            text-align:center;
+        }
+        h1{
+            color:#263b80;
+            font-size:35px;
+        }
+        p{
+            color:#555;
+        }
+        nav{
+            background-color:#263b80;
+            padding:18px;
+        }
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+            font-weight:bold;
+        }
+        nav a:hover{
+            color:yellow;
+        }
+        h2{
+            color:#263b80;
+        }
+        form {
+            background-color:white;
+            padding:25px;
+            margin:20px auto;
+            width:300px;
+            border-radius: 10px;
+            box-shadow:0 2px 10px #cccccc;
+        }
+label {
+    display:block;
+    text-align:left;
+    margin-top:10px;
+}
+input {
+    padding:10px;
+    width:90%;
+    margin-top:8px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+button:hover {
+    background-color:#4059b5;
+}
+footer {
+    background-color:#263b80;
+    color:white;
+    padding:15px;
+    margin-top:30px;
+}
+hr {
+    border:1px solid #ddd;
+    margin:30px;
+}
+ </style>
+</head>
+<body>
+    <h1>Welcome to Quizpro</h1>
+    <p>online testong platform</p>
+    <nav>
+        <a href="#">home</a>
+        <a href="#">login</a>
+        <a href="#">register</a>
+        <a href="#">About</a>
+    </nav>
+    <h2>Student login</h2>
+    <form>
+        <label>Username:</label>
+        <input type="text"placeholder="Enter your username">
+        <br><br>
+
+        <label>pasword:</label>
+        <input type="text"placeholder="Enter your pasword">
+        <br><br>
+
+        <button type="submit">login</button>
+    </form>
+    <hr>
+    <h2id="register">Student Registration</h2>
+    <form >
+        <label>Full Name:</label>
+        <input type="text"placeholder+"Enter your full name"required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email"placeholder="Enter your email"required>
+        <br><br>
+
+        <label>password:</label>
+        <input type="password"placeholder="create password"required>
+        <br><br>
+
+        <label>confirm password:</label>
+        <input type="password"placeholder="confirm password"required>
+        <br><br>
+
+        <button type="submit">register</button>
+
+    </form>
+    <hr>
+
+    <footer>
+        <p>2026 OuizPro Online Testing Platform</p>
+    </footer>
+<hr>
+<h2id="quiz">Start Your Quiz</h2>
+<form id="quizForm"> 
+
+   <h3>Question 1: HTML stands for?</h3>
+
+<label>
+<input type="radio" name="q1" value="a">
+Hyper Text Markup Language
+</label><br>
+
+<label>
+<input type="radio" name="q1" value="b">
+High Text Machine Language
+</label><br>
+
+<label>
+<input type="radio" name="q1" value="c">
+Hyper Tool Multi Language
+</label><br>
+
+<h3>Question 2: Which language is used to style web pages?</h3>
+
+<label>
+<input type="radio" name="q2" value="a">
+HTML
+</label><br>
+
+<label>
+<input type="radio" name="q2" value="b">
+CSS
+</label><br>
+
+<label>
+<input type="radio" name="q2" value="c">
+Python
+</label><br>
+
+<h3>Question 3: Which tag is used to create a hyperlink in HTML?</h3>
+
+<label>
+<input type="radio" name="q3" value="a">
+&lt;img&gt;
+</label><br>
+
+<label>
+<input type="radio" name="q3" value="b">
+&lt;a&gt;
+</label><br>
+
+<label>
+<input type="radio" name="q3" value="c">
+&lt;p&gt;
+</label><br>
+
+<button type="button" onclick="checkAnswer()">
+Submit Quiz
+</button>
+</form>
+
+
+<p id="result"></p>
+
+
+
+<script>
+   
+function checkAnswer() {
+    let score = 0;
+
+    let q1 = document.querySelector('input[name="q1"]:checked');
+    let q2 = document.querySelector('input[name="q2"]:checked');
+    let q3 = document.querySelector('input[name="q3"]:checked');
+
+    if (!q1 || !q2 || !q3) {
+        document.getElementById("result").innerHTML =
+            "Please answer all questions.";
+        return;
+    }
+
+    if (q1.value === "a") score++;
+    if (q2.value === "b") score++;
+    if (q3.value === "b") score++;
+
+    document.getElementById("result").innerHTML =
+        "Your Score: " + score + "/3";
+}
+
+</script>
+
+</body>
+</html>
