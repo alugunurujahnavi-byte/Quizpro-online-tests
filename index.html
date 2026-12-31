@@ -1,211 +1,309 @@
-<!DOCTYPE html>
-<html>
-<head>
-   
-    <title>Quizpro online tests</title>
-    <style>
-        body{
-            font-family:Arial,sans-serif ;
-            background-color:#f0f4ff;
-            margin:0;
-            padding:20px;
-            text-align:center;
-        }
-        h1{
-            color:#263b80;
-            font-size:35px;
-        }
-        p{
-            color:#555;
-        }
-        nav{
-            background-color:#263b80;
-            padding:18px;
-        }
-        nav a{
-            color:white;
-            text-decoration:none;
-            margin:15px;
-            font-weight:bold;
-        }
-        nav a:hover{
-            color:yellow;
-        }
-        h2{
-            color:#263b80;
-        }
-        form {
-            background-color:white;
-            padding:25px;
-            margin:20px auto;
-            width:300px;
-            border-radius: 10px;
-            box-shadow:0 2px 10px #cccccc;
-        }
-label {
-    display:block;
-    text-align:left;
-    margin-top:10px;
-}
-input {
-    padding:10px;
-    width:90%;
-    margin-top:8px;
-    border:1px solid #ccc;
-    border-radius:5px;
-}
-button:hover {
-    background-color:#4059b5;
-}
-footer {
-    background-color:#263b80;
-    color:white;
-    padding:15px;
-    margin-top:30px;
-}
-hr {
-    border:1px solid #ddd;
-    margin:30px;
-}
- </style>
-</head>
-<body>
-    <h1>Welcome to Quizpro</h1>
-    <p>online testong platform</p>
-    <nav>
-        <a href="#">home</a>
-        <a href="#">login</a>
-        <a href="#">register</a>
-        <a href="#">About</a>
-    </nav>
-    <h2>Student login</h2>
-    <form>
-        <label>Username:</label>
-        <input type="text"placeholder="Enter your username">
-        <br><br>
+\<!DOCTYPE html>
 
-        <label>pasword:</label>
-        <input type="text"placeholder="Enter your pasword">
-        <br><br>
+\<html> \<head>     \<title>QuizPro Online Tests\</title>
 
-        <button type="submit">login</button>
-    </form>
-    <hr>
-    <h2id="register">Student Registration</h2>
-    <form >
-        <label>Full Name:</label>
-        <input type="text"placeholder+"Enter your full name"required>
-        <br><br>
-
-        <label>Email:</label>
-        <input type="email"placeholder="Enter your email"required>
-        <br><br>
-
-        <label>password:</label>
-        <input type="password"placeholder="create password"required>
-        <br><br>
-
-        <label>confirm password:</label>
-        <input type="password"placeholder="confirm password"required>
-        <br><br>
-
-        <button type="submit">register</button>
-
-    </form>
-    <hr>
-
-    <footer>
-        <p>2026 OuizPro Online Testing Platform</p>
-    </footer>
-<hr>
-<h2id="quiz">Start Your Quiz</h2>
-<form id="quizForm"> 
-
-   <h3>Question 1: HTML stands for?</h3>
-
-<label>
-<input type="radio" name="q1" value="a">
-Hyper Text Markup Language
-</label><br>
-
-<label>
-<input type="radio" name="q1" value="b">
-High Text Machine Language
-</label><br>
-
-<label>
-<input type="radio" name="q1" value="c">
-Hyper Tool Multi Language
-</label><br>
-
-<h3>Question 2: Which language is used to style web pages?</h3>
-
-<label>
-<input type="radio" name="q2" value="a">
-HTML
-</label><br>
-
-<label>
-<input type="radio" name="q2" value="b">
-CSS
-</label><br>
-
-<label>
-<input type="radio" name="q2" value="c">
-Python
-</label><br>
-
-<h3>Question 3: Which tag is used to create a hyperlink in HTML?</h3>
-
-<label>
-<input type="radio" name="q3" value="a">
-&lt;img&gt;
-</label><br>
-
-<label>
-<input type="radio" name="q3" value="b">
-&lt;a&gt;
-</label><br>
-
-<label>
-<input type="radio" name="q3" value="c">
-&lt;p&gt;
-</label><br>
-
-<button type="button" onclick="checkAnswer()">
-Submit Quiz
-</button>
-</form>
-
-
-<p id="result"></p>
-
-
-
-<script>
-   
-function checkAnswer() {
-    let score = 0;
-
-    let q1 = document.querySelector('input[name="q1"]:checked');
-    let q2 = document.querySelector('input[name="q2"]:checked');
-    let q3 = document.querySelector('input[name="q3"]:checked');
-
-    if (!q1 || !q2 || !q3) {
-        document.getElementById("result").innerHTML =
-            "Please answer all questions.";
-        return;
+```
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f4ff;
+        margin: 0;
+        padding: 20px;
+        text-align: center;
     }
 
-    if (q1.value === "a") score++;
-    if (q2.value === "b") score++;
-    if (q3.value === "b") score++;
+    h1 {
+        color: #263b80;
+        font-size: 35px;
+    }
 
-    document.getElementById("result").innerHTML =
-        "Your Score: " + score + "/3";
+    p {
+        color: #555;
+    }
+
+    nav {
+        background-color: #263b80;
+        padding: 18px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 15px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: yellow;
+    }
+
+    h2 {
+        color: #263b80;
+    }
+
+    form {
+        background-color: white;
+        padding: 25px;
+        margin: 20px auto;
+        width: 300px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px #cccccc;
+    }
+
+    label {
+        display: block;
+        text-align: left;
+        margin-top: 10px;
+    }
+
+    input {
+        padding: 10px;
+        width: 90%;
+        margin-top: 8px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    button {
+        background-color: #263b80;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #4059b5;
+    }
+
+    button:disabled {
+        background-color: gray;
+        cursor: not-allowed;
+    }
+
+    #timer {
+        font-size: 22px;
+        font-weight: bold;
+        color: red;
+        margin: 20px;
+    }
+
+    #quizForm {
+        width: 70%;
+        max-width: 500px;
+    }
+#quizForm label {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    margin: 12px;
+    gap: 10px;
 }
 
-</script>
+#quizForm input[type="radio"] {
+    width: auto;
+    margin: 0;
+}
+   
 
-</body>
-</html>
+    footer {
+        background-color: #263b80;
+        color: white;
+        padding: 15px;
+        margin-top: 30px;
+    }
+
+    hr {
+        border: 1px solid #ddd;
+        margin: 30px;
+    }
+</style>
+```
+
+\</head>
+
+\<body>
+
+```
+<h1>Welcome to QuizPro</h1>
+<p>Online Testing Platform</p>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#login">Login</a>
+    <a href="#register">Register</a>
+    <a href="#quiz">Quiz</a>
+</nav>
+
+<h2 id="login">Student Login</h2>
+
+<form>
+    <label>Username:</label>
+    <input type="text" placeholder="Enter your username">
+
+    <label>Password:</label>
+    <input type="password" placeholder="Enter your password">
+
+    <br><br>
+    <button type="submit">Login</button>
+</form>
+
+<hr>
+
+<h2 id="register">Student Registration</h2>
+
+<form>
+    <label>Full Name:</label>
+    <input type="text" placeholder="Enter your full name" required>
+
+    <label>Email:</label>
+    <input type="email" placeholder="Enter your email" required>
+
+    <label>Password:</label>
+    <input type="password" placeholder="Create password" required>
+
+    <label>Confirm Password:</label>
+    <input type="password" placeholder="Confirm password" required>
+
+    <br><br>
+    <button type="submit">Register</button>
+</form>
+
+<hr>
+
+<h2 id="quiz">Start Your Quiz</h2>
+
+<div id="timer">Time Left: 60s</div>
+
+<form id="quizForm">
+
+    <h3>Question 1: HTML stands for?</h3>
+
+    <label>
+        <input type="radio" name="q1" value="a">
+        Hyper Text Markup Language
+    </label>
+
+    <label>
+        <input type="radio" name="q1" value="b">
+        High Text Machine Language
+    </label>
+
+    <label>
+        <input type="radio" name="q1" value="c">
+        Hyper Tool Multi Language
+    </label>
+
+    <h3>Question 2: Which language is used to style web pages?</h3>
+
+    <label>
+        <input type="radio" name="q2" value="a">
+        HTML
+    </label>
+
+    <label>
+        <input type="radio" name="q2" value="b">
+        CSS
+    </label>
+
+    <label>
+        <input type="radio" name="q2" value="c">
+        Python
+    </label>
+
+    <h3>Question 3: Which tag is used to create a hyperlink in HTML?</h3>
+
+    <label>
+        <input type="radio" name="q3" value="a">
+        &lt;img&gt;
+    </label>
+
+    <label>
+        <input type="radio" name="q3" value="b">
+        &lt;a&gt;
+    </label>
+
+    <label>
+        <input type="radio" name="q3" value="c">
+        &lt;p&gt;
+    </label>
+
+    <br>
+
+    <button type="button" id="submitBtn" onclick="checkAnswer()">
+        Submit Quiz
+    </button>
+
+</form>
+
+<h2 id="result"></h2>
+
+<footer>
+    <p style="color:white;">2026 QuizPro Online Testing Platform</p>
+</footer>
+
+<script>
+
+    let timeLeft = 60;
+    let submitted = false;
+
+    let timer = setInterval(function() {
+
+        timeLeft--;
+
+        document.getElementById("timer").innerText =
+            "Time Left: " + timeLeft + "s";
+
+        if (timeLeft <= 0) {
+
+            clearInterval(timer);
+
+            document.getElementById("timer").innerText =
+                "Time is Up!";
+
+            checkAnswer();
+
+        }
+
+    }, 1000);
+
+
+    function checkAnswer() {
+
+        if (submitted) {
+            return;
+        }
+
+        submitted = true;
+
+        let score = 0;
+
+        let q1 = document.querySelector('input[name="q1"]:checked');
+        let q2 = document.querySelector('input[name="q2"]:checked');
+        let q3 = document.querySelector('input[name="q3"]:checked');
+
+        if (q1 && q1.value === "a") score++;
+
+        if (q2 && q2.value === "b") score++;
+
+        if (q3 && q3.value === "b") score++;
+
+        document.getElementById("result").innerHTML =
+            "Quiz Submitted Successfully!<br>" +
+            "Your Score: " + score + "/3";
+
+        document.getElementById("submitBtn").disabled = true;
+
+        document.querySelectorAll('#quizForm input').forEach(function(input) {
+            input.disabled = true;
+        });
+
+        clearInterval(timer);
+
+    }
+
+</script>
+```
+
+\</body> \</html>
